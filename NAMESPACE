@@ -1,0 +1,6 @@
+export(fit_scenario3a_gamma)
+export(scenario3a_gamma_model)
+export(scenario3a_gamma_stan_file)
+export(scenario3a_logconv_grid)
+export(scenario3a_logconv_integrate)
+export(scenario3a_loglik_reference)
